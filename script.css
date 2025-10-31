@@ -4,9 +4,11 @@
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   height: 100%;
   width: 100%;
+  letter-spacing: 0.1rem;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
 
@@ -52,25 +54,28 @@ header .right a {
   header .right {
     display: none;
   }
+  .heading {
+    margin-top: 2rem;
+  }
   .heading span {
     display: none;
   }
 }
-section1 {
+.section1 {
   position: relative;
 }
-section1 .section1 {
+.section1 .main-head {
   max-width: 1500px;
   margin: auto;
 }
-section1 .section1 img {
+.section1 .main-head img {
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
   -o-object-position: center;
      object-position: center;
 }
-section1 .section1 .heading {
+.section1 .main-head .heading {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -79,21 +84,310 @@ section1 .section1 .heading {
   letter-spacing: 0.3rem;
   color: rgb(255, 255, 255);
 }
-section1 .section1 .heading b {
+.section1 .main-head .heading b {
   padding: 0.5rem 1rem;
   font-size: 2.5rem;
   background-color: rgba(0, 0, 0, 0.733);
 }
 
-section {
+.text-house {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  background-color: rgb(0, 0, 0);
+}
+
+.section2 {
+  max-width: 1500px;
+  margin: auto;
   padding: 0.3rem 0.7rem;
 }
-section .project-section .pro-hed {
+.section2 .pro-hed {
   padding: 1rem 1.7rem;
 }
-section .project-section .pro-hed p {
+.section2 .pro-hed p {
   border-bottom: 1px solid lightgrey;
   font-weight: 500px;
   font-size: 1.7rem;
   padding: 2rem 0;
+}
+.section2 .project-section .upper-box .left-box .box-1 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .project-section .upper-box .left-box .box-1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .project-section .upper-box .left-box .box-2 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .project-section .upper-box .left-box .box-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .project-section .right-box .box-1 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .project-section .right-box .box-1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .project-section .right-box .box-2 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .project-section .right-box .box-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .lower-box .left-box .box-1 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .lower-box .left-box .box-1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .lower-box .left-box .box-2 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .lower-box .left-box .box-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .right-box .box-1 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .right-box .box-1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+.section2 .right-box .box-2 {
+  position: relative;
+  padding: 0 1rem;
+}
+.section2 .right-box .box-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 610px) {
+  .left-box, .right-box {
+    display: flex;
+  }
+}
+@media (min-width: 990px) {
+  .upper-box, .lower-box {
+    display: flex;
+  }
+}
+.about {
+  padding: 2rem 1.5rem;
+}
+.about .about-head {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.about .about-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+.architect-1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.architect-1 .name {
+  margin-top: 1rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+.architect-1 .occu {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: grey;
+}
+.architect-1 .about-a {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+.architect-1 a {
+  width: 100%;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  margin-top: 1.5rem;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  background-color: #333;
+}
+
+.architect-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.architect-2 .name {
+  margin-top: 1rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+.architect-2 .occu {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: grey;
+}
+.architect-2 .about-a {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+.architect-2 a {
+  width: 100%;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  margin-top: 1.5rem;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  background-color: #333;
+}
+
+.architects {
+  padding: 1rem;
+}
+
+@media (min-width: 610px) {
+  .upper-box-architects {
+    display: flex;
+    gap: 1rem;
+  }
+  .lower-box-architects {
+    display: flex;
+    gap: 1rem;
+  }
+}
+@media (min-width: 990px) {
+  .architects {
+    display: flex;
+    gap: 1rem;
+  }
+}
+.contact {
+  padding: 2rem 1.5rem;
+}
+.contact .contact-head {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid lightgrey;
+  margin-bottom: 1rem;
+}
+.contact .contact-text {
+  font-size: 0.9rem;
+}
+.contact input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid lightgrey;
+}
+.contact button {
+  padding: 0.7rem 1.5rem;
+  font-size: 1.2rem;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.last-section {
+  padding: 1rem;
+}
+.last-section img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+
+footer {
+  position: relative;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  height: 10dvh;
+}
+footer p {
+  font-size: 0.9rem;
+}
+footer .owner {
+  color: white;
+  font-size: 0.5rem;
+  position: absolute;
+  padding-left: 1rem;
+  bottom: 0;
+  left: 0;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 610px) {
+  .owner {
+    width: 100%;
+    text-align: center;
+  }
 }/*# sourceMappingURL=script.css.map */
